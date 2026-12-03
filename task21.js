@@ -1,3 +1,3 @@
-console.log(hoisting); 
-var hoisting = "Now initialized";
-console.log(hoisting);
+console.log(hoistingexample); 
+var hoistingexample = "Now initialized";
+console.log(hoistingexample);
